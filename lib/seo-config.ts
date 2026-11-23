@@ -9,37 +9,37 @@ export const OG_IMAGE = {
 
 export const SEO_PAGES = {
   home: {
-    title: "Best Digital Marketing Company in Delhi",
+    title: "Digital Marketing Agency in Delhi | Digivanta",
     description:
       "Digivanta is a digital marketing agency in Delhi helping businesses grow with SEO, Google Ads, social media marketing, web development and more.",
     path: "/",
     keywords: ["digital marketing company in Delhi", "digital marketing agency Delhi", "digital marketing services Delhi"],
   },
   about: {
-    title: "About Our Digital Marketing Agency",
+    title: "About Digivanta | Digital Marketing Agency in Delhi",
     description:
-      "Meet Digivanta, a Delhi digital agency founded in 2023 to help startups and businesses grow through SEO, paid media, branding and development.",
+      "Learn about Digivanta, a digital marketing agency in Delhi founded in 2023. Meet our team and learn how we help businesses grow through SEO, branding and web development.",
     path: "/about",
     keywords: ["Digital Marketing Agency in Delhi", "Digital Marketing Company in Delhi", "Digivanta", "About Digivanta", "Digital Marketing Services in Delhi", "SEO Company in Delhi", "Website Development Company in Delhi", "Branding Agency in Delhi"],
   },
   contact: {
-    title: "Contact Our Digital Marketing Team",
+    title: "Contact Digivanta | Digital Marketing Agency in Delhi",
     description:
-      "Contact Digivanta in Delhi for a consultation about SEO, Google Ads, social media marketing, website development or mobile app development.",
+      "Have a project in mind? Contact Digivanta to discuss SEO, Google Ads, social media marketing, web development or branding. Get in touch for a free consultation.",
     path: "/contact",
     keywords: ["Contact Digivanta", "Digital Marketing Agency in Delhi", "Contact Digital Marketing Company in Delhi", "SEO Company in Delhi", "Digital Marketing Services in Delhi", "Website Development Company in Delhi", "Google Ads Services in Delhi", "Social Media Marketing Agency in Delhi"],
   },
   team: {
-    title: "Meet Our Digital Team | Marketers, Designers & Developers | Digivanta",
+    title: "Meet Digivanta's Digital Marketing Team in Delhi",
     description:
-      "Meet Digivanta’s Delhi-based team of marketers, developers, graphic designers and video editors working together to build brands and drive digital growth.",
+      "Meet the people behind Digivanta. Get to know our digital marketers, designers and developers working together to build better digital experiences.",
     path: "/digivanta-team",
     keywords: ["Digivanta Team", "Digital Marketing Team in Delhi", "Digivanta Digital Marketing Team", "Digital Marketing Experts in Delhi", "SEO Specialists in Delhi", "Web Developers at Digivanta", "Graphic Designers at Digivanta", "Digital Marketing Professionals", "Digivanta Founder and CEO"],
   },
   faq: {
-    title: "Digital Marketing FAQs",
+    title: "Digital Marketing FAQs | SEO, Google Ads & More - Digivanta",
     description:
-      "Get clear answers about SEO timelines, Google Ads, social media marketing, lead generation and working with Digivanta in Delhi.",
+      "Have questions about digital marketing? Get clear answers about SEO, Google Ads, social media marketing, website rankings and growing your business with Digivanta.",
     path: "/faq",
   },
   sitemap: {
@@ -49,58 +49,57 @@ export const SEO_PAGES = {
     path: "/sitemap.html",
   },
   seo: {
-    title: "SEO Company in Delhi | Expert SEO Services",
+    title: "SEO Company in Delhi | Expert SEO Services | Digivanta",
     description:
-      "Improve rankings and organic leads with Digivanta's SEO services in Delhi, including technical SEO, local SEO, content strategy and AI search optimization.",
+      "Get expert SEO services in Delhi with Digivanta. Improve search rankings, grow organic traffic and attract potential customers through effective SEO strategies.",
     path: "/seo-services-in-delhi",
     keywords: ["SEO company in Delhi", "SEO services in Delhi", "local SEO Delhi", "technical SEO services", "SEO agency Delhi NCR"],
   },
   ppc: {
-    title: "Google Ads & PPC Company in Delhi",
+    title: "Google Ads Agency in Delhi | PPC Services | Digivanta",
     description:
-      "Generate qualified leads with Digivanta's Google Ads and PPC management in Delhi, including search ads, remarketing and ecommerce campaigns.",
+      "Get Google Ads and PPC management services in Delhi from Digivanta. Reach potential customers, generate qualified leads and improve campaign performance.",
     path: "/ppc-company-in-delhi",
     keywords: ["Google Ads company in Delhi", "PPC company in Delhi", "Google Ads agency Delhi", "PPC management Delhi", "lead generation Delhi"],
   },
   social: {
-    title: "Social Media Marketing Company in Delhi",
+    title: "Social Media Marketing Company in Delhi | Digivanta",
     description:
-      "Build reach, engagement and leads with Digivanta's social media marketing in Delhi for Instagram, Facebook and LinkedIn.",
+      "Grow your brand with social media marketing services in Delhi. Digivanta helps businesses improve reach, engagement and leads on Instagram, Facebook and LinkedIn.",
     path: "/social-media-marketing-in-delhi",
     keywords: ["social media marketing company in Delhi", "social media agency Delhi", "Instagram marketing Delhi", "Facebook marketing Delhi", "LinkedIn marketing Delhi"],
   },
   content: {
-    title: "Content Marketing Services in Delhi",
+    title: "Content Marketing Services in Delhi | Digivanta",
     description:
-      "Build visibility and trust with Digivanta's content marketing services in Delhi, including SEO website copy, blogs and articles that attract qualified leads.",
+      "Want your brand found on Google and AI search? Digivanta creates SEO, AEO and GEO-focused content that builds visibility, attracts customers and generates leads.",
     path: "/content-marketing-in-delhi",
     keywords: ["content marketing services in Delhi", "content writing Delhi", "SEO content writing Delhi", "blog writing services Delhi"],
   },
   design: {
-    title: "Graphic Design Company in Delhi",
-    description:
-      "Create a distinctive brand with Digivanta's graphic design services in Delhi, including logos, brand identity, social creatives, brochures and web graphics.",
+    title: "Graphic Design Company in Delhi | Creative Designs",
+    description:"Want your brand to stand out? Get eye-catching logos, unique brand identity and creative designs that make your business memorable. Talk to Digivanta!",
     path: "/graphic-designing-company-in-delhi",
     keywords: ["graphic design company in Delhi", "graphic design agency Delhi", "logo design Delhi", "brand identity design Delhi"],
   },
   orm: {
-    title: "ORM Company in Delhi | Reputation Management",
+    title: "Online Reputation Management Company in Delhi | Digivanta",
     description:
-      "Protect your brand with Digivanta's online reputation management in Delhi, including review management, monitoring and search reputation support.",
+      "Are negative reviews affecting customer trust? Digivanta helps businesses manage online reviews, monitor brand mentions and build a stronger reputation.",
     path: "/online-reputation-management-company-in-delhi",
     keywords: ["ORM company in Delhi", "online reputation management Delhi", "reputation management services Delhi", "review management Delhi"],
   },
   web: {
-    title: "Web Development Company in Delhi",
+    title: "Website Development Company in Delhi | Get Custom Websites",
     description:
-      "Launch a fast, responsive and SEO-friendly website with Digivanta's web development services in Delhi for businesses, ecommerce and custom platforms.",
+      "Need a website that brings customers? Digivanta builds custom, mobile-friendly and SEO-ready websites in Delhi to help your business stand out and grow online.",
     path: "/web-development-company-in-delhi",
     keywords: ["web development company in Delhi", "website development Delhi", "web design company Delhi", "ecommerce development Delhi"],
   },
   app: {
-    title: "Mobile App Development Company in Delhi",
+    title: "Mobile App Development Company in Delhi | Digivanta",
     description:
-      "Build scalable Android, iOS, Flutter and React Native apps with Digivanta, a mobile app development company serving startups and enterprises in Delhi.",
+      "Have an app idea? Digivanta builds custom Android, iOS and cross-platform apps in Delhi, designed for smooth user experiences and business growth.",
     path: "/mobile-app-development-in-delhi",
     keywords: ["mobile app development company in Delhi", "app developers Delhi", "Android app development Delhi", "iOS app development Delhi", "Flutter development Delhi"],
   },
