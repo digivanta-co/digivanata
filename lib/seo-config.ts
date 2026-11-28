@@ -9,7 +9,7 @@ export const OG_IMAGE = {
 
 export const SEO_PAGES = {
   home: {
-    title: "Digital Marketing Agency in Delhi | Digivanta",
+    title: "Digital Marketing Agency in Delhi",
     description:
       "Digivanta is a digital marketing agency in Delhi helping businesses grow with SEO, Google Ads, social media marketing, web development and more.",
     path: "/",
