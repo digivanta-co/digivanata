@@ -21,7 +21,6 @@ export function OrganizationJsonLd() {
         "@type": ["Organization", "ProfessionalService"],
         "@id": ORG_ID,
         name: "Digivanta",
-        alternateName: "Digivanta Digital Marketing",
         description:
           "Digital marketing company in Delhi offering SEO, PPC, social media marketing, content marketing, graphic design, web and mobile app development.",
         url: SITE_URL,
