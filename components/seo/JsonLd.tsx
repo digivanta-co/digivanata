@@ -70,7 +70,6 @@ export function WebSiteJsonLd() {
         "@id": SITE_ID,
         url: SITE_URL,
         name: "Digivanta",
-        alternateName: "Digivanta Digital Marketing",
         publisher: { "@id": ORG_ID },
         inLanguage: "en-IN",
       }}
