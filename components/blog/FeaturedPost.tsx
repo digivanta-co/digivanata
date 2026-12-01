@@ -8,9 +8,6 @@ export default function FeaturedPost({ post }: { post: BlogListPost }) {
   const img = post.mainImage?.asset
     ? urlForImage(post.mainImage).width(1200).height(675).fit("crop").auto("format").url()
     : null;
-  const authorImg = post.author?.image?.asset
-    ? urlForImage(post.author.image).width(64).height(64).fit("crop").auto("format").url()
-    : null;
 
   return (
     <article className="blog-featured">
@@ -36,10 +33,6 @@ export default function FeaturedPost({ post }: { post: BlogListPost }) {
 
         <div className="blog-featured__meta">
           <span className="blog-featured__author">
-            {authorImg ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={authorImg} alt="" />
-            ) : <b aria-hidden="true">{titleInitial(post.author?.name)}</b>}
             {post.author?.name || BLOG_INDEX.defaultAuthor}
           </span>
           <span className="blog-featured__date"><Clock />{formatDate(post.publishedAt)}</span>

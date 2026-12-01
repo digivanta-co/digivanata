@@ -123,13 +123,7 @@ export default async function BlogIndexPage({
         </section>
       ) : (
         <>
-          <section className="container blog-featured-wrap">
-            <div className="blog-section-head blog-section-head--featured">
-              <span className="blog-section-head__kicker">{BLOG_INDEX.featuredLabel}</span>
-              <span className="blog-rule" />
-            </div>
-            <FeaturedPost post={featured} />
-          </section>
+         
           {latest.length ? <section className="container blog-latest">
           <Reveal className="blog-section-head">
             <span className="blog-section-head__kicker">{BLOG_INDEX.latestLabel}</span>
