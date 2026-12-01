@@ -1,24 +1,27 @@
 import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import { RdHeadingFx, ScrollProgress } from "@/components/redesign/primitives";
 import RdHero from "@/components/redesign/RdHero";
 import RdMarquee from "@/components/redesign/RdMarquee";
 import RdStory from "@/components/redesign/RdStory";
-import RdIntro from "@/components/redesign/RdIntro";
-import RdWhyNeed from "@/components/redesign/RdWhyNeed";
-import RdServices from "@/components/redesign/RdServices";
-import RdJourney from "@/components/redesign/RdJourney";
-import RdBigType from "@/components/redesign/RdBigType";
-import RdWhyDigivanta from "@/components/redesign/RdWhyDigivanta";
-import RdProcess from "@/components/redesign/RdProcess";
-import RdIndustries from "@/components/redesign/RdIndustries";
-import RdTools from "@/components/redesign/RdTools";
-import RdCounter from "@/components/redesign/RdCounter";
-import RdResults from "@/components/redesign/RdResults";
-import RdFaq from "@/components/redesign/RdFaq";
-import RdFinalCta from "@/components/redesign/RdFinalCta";
+
+// Below-the-fold sections: still server-rendered (ssr defaults to true, so the
+// HTML + SEO content ships), but their client JS is code-split into separate
+// chunks that load/hydrate after the critical above-the-fold work.
+const RdIntro = dynamic(() => import("@/components/redesign/RdIntro"));
+const RdWhyNeed = dynamic(() => import("@/components/redesign/RdWhyNeed"));
+const RdServices = dynamic(() => import("@/components/redesign/RdServices"));
+const RdJourney = dynamic(() => import("@/components/redesign/RdJourney"));
+const RdBigType = dynamic(() => import("@/components/redesign/RdBigType"));
+const RdWhyDigivanta = dynamic(() => import("@/components/redesign/RdWhyDigivanta"));
+const RdProcess = dynamic(() => import("@/components/redesign/RdProcess"));
+const RdIndustries = dynamic(() => import("@/components/redesign/RdIndustries"));
+const RdTools = dynamic(() => import("@/components/redesign/RdTools"));
+const RdResults = dynamic(() => import("@/components/redesign/RdResults"));
+const RdFaq = dynamic(() => import("@/components/redesign/RdFaq"));
+const RdFinalCta = dynamic(() => import("@/components/redesign/RdFinalCta"));
 import {
   RD_BIGTYPE_1,
-  RD_BIGTYPE_2,
 } from "@/lib/redesign-data";
 import { OrganizationJsonLd, WebPageJsonLd, WebSiteJsonLd } from "@/components/seo/JsonLd";
 import { SEO_PAGES } from "@/lib/seo-config";

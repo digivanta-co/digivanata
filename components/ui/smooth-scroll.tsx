@@ -10,7 +10,13 @@ if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 /** Lenis smooth scrolling driven by gsap.ticker and synced with ScrollTrigger (for pinning). */
 export default function SmoothScroll() {
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // Skip Lenis on touch devices — native scrolling is faster and avoids a
+    // continuous rAF + scroll-handler load that hurts mobile responsiveness.
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      window.matchMedia("(pointer: coarse)").matches
+    )
+      return;
 
     const lenis = new Lenis({
       duration: 1.0,
