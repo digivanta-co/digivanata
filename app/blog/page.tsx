@@ -38,6 +38,7 @@ export default async function BlogIndexPage({
   const query = (filters.q ?? "").trim();
   const activeCategory = (filters.category ?? "").trim();
   const posts = await client.fetch<BlogListPost[]>(POSTS_QUERY, {}, options);
+  console.log(posts)
   const categories = Array.from(
     new Set(posts.flatMap((post) => (post.categories ?? []).filter(Boolean) as string[])),
   ).sort((a, b) => a.localeCompare(b));
@@ -53,7 +54,7 @@ export default async function BlogIndexPage({
     return matchesCategory && matchesQuery;
   });
   const featured = visiblePosts[0];
-  const latest = visiblePosts.slice(1);
+ 
 
   return (
     <main className="gd blog blog-index">
@@ -124,16 +125,16 @@ export default async function BlogIndexPage({
       ) : (
         <>
          
-          {latest.length ? <section className="container blog-latest">
+          {posts.length ? <section className="container blog-latest">
           <Reveal className="blog-section-head">
             <span className="blog-section-head__kicker">{BLOG_INDEX.latestLabel}</span>
             <span className="blog-rule" />
             <span className="blog-section-head__count">
-              {latest.length} {latest.length === 1 ? BLOG_INDEX.articleLabel : BLOG_INDEX.articlesLabel}
+              {posts.length} {posts.length === 1 ? BLOG_INDEX.articleLabel : BLOG_INDEX.articlesLabel}
             </span>
           </Reveal>
-          <div className={`blog-grid${latest.length === 1 ? " blog-grid--solo" : ""}`}>
-            {latest.map((post, i) => (
+          <div className={`blog-grid${posts.length === 0 ? " blog-grid--solo" : ""}`}>
+            {posts.map((post, i) => (
               <Reveal
                 key={post._id}
                 delay={(i % 3) + 1}
