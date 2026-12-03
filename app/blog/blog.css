@@ -206,6 +206,9 @@
 .blog-article { --blog-col: 1000px; }
 .blog-article__layout { display: grid; grid-template-columns: minmax(200px, 250px) minmax(0, var(--blog-col)); gap: clamp(2rem, 5vw, 5rem); justify-content: center; align-items: start; padding: clamp(2rem, 4vw, 3.75rem) 0 0; }
 .blog-article__content { min-width: 0; }
+/* Posts with no TOC sidebar (no h2 headings) — drop the reserved rail column
+   so the content doesn't fall into the narrow 250px slot. */
+.blog-article__layout--solo { grid-template-columns: minmax(0, var(--blog-col)); }
 .blog-article__rail { position: sticky; top: 6.5rem; align-self: start; }
 .blog-article__head { padding: 0; }
 

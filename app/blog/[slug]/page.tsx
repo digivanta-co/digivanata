@@ -128,7 +128,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         ]}
       />
       <article className="blog-article">
-        <div className="container blog-article__layout">
+        <div className={`container blog-article__layout${headings.length ? "" : " blog-article__layout--solo"}`}>
           {headings.length ? (
             <aside className="blog-article__rail">
               <TocHighlight />
