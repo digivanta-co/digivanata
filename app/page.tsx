@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { RdHeadingFx, ScrollProgress } from "@/components/redesign/primitives";
 import RdHero from "@/components/redesign/RdHero";
+import GoogleReviews from "@/components/GoogleReviews";
 import RdMarquee from "@/components/redesign/RdMarquee";
 import RdStory from "@/components/redesign/RdStory";
 
@@ -57,6 +58,7 @@ export default function Home() {
       <RdTools />
     
       <RdResults />
+      <GoogleReviews />
       <RdFaq />
       <RdFinalCta />
     </main>

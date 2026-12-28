@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const OG_IMAGE = {
-  url: "/digivanta.png",
-  width: 1764,
+  url: "/og-digivanta.png",
+  width: 1731,
   height: 909,
   alt: "Digivanta — digital growth through SEO, ads, social media, websites and apps",
 } as const;

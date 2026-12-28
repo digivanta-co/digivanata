@@ -107,7 +107,7 @@ const INFO_BLOCKS = [
       <p className="m-0 text-[0.88rem] leading-relaxed text-white/75">
         Digivanta
         <br />
-        Delhi NCR, India
+       4th floor, Plot no. 120, Block A, Sewak Park, Uttam Nagar, New Delhi, Delhi, 110059
       </p>
     ),
   },
@@ -118,7 +118,7 @@ const INFO_BLOCKS = [
       <p className="m-0 text-[0.88rem] leading-relaxed text-white/75">
         Phone :{" "}
         <a href="tel:+918800585867" className="transition-colors hover:text-[#e4c766]">
-          +91 88005 85867
+          +91 09999911195
         </a>
         <br />
         Email :{" "}

@@ -1,9 +1,6 @@
 import type { SVGProps } from "react";
 
-/* ================================================================
-   SEO page icon set — crisp 24px stroke icons (currentColor).
-   Replaces emoji across the SEO page for a professional look.
-   ================================================================ */
+
 
 type IconProps = SVGProps<SVGSVGElement>;
 
@@ -19,7 +16,7 @@ const base = (p: IconProps) => ({
   ...p,
 });
 
-/* ---- Search / platforms ---- */
+
 const Search = (p: IconProps) => (
   <svg {...base(p)}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.4-3.4" /></svg>
 );
