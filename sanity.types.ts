@@ -50,6 +50,16 @@ export type BlockContent = Array<
       _type: "image";
       _key: string;
     }
+  | {
+      rows?: Array<{
+        cells?: Array<string>;
+        _type: "tableRow";
+        _key: string;
+      }>;
+      header?: boolean;
+      _type: "table";
+      _key: string;
+    }
 >;
 
 export type Category = {

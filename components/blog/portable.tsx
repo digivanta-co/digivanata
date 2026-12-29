@@ -54,5 +54,37 @@ export const portableComponents: PortableTextComponents = {
         </figure>
       );
     },
+    table: ({ value }) => {
+      const v = value as { rows?: { cells?: string[] }[]; header?: boolean };
+      const rows = Array.isArray(v.rows) ? v.rows : [];
+      if (!rows.length) return null;
+      const useHeader = v.header !== false;
+      const headRow = useHeader ? rows[0] : null;
+      const bodyRows = useHeader ? rows.slice(1) : rows;
+      return (
+        <div className="blog-table-wrap">
+          <table className="blog-table">
+            {headRow ? (
+              <thead>
+                <tr>
+                  {(headRow.cells ?? []).map((c, i) => (
+                    <th key={i}>{c}</th>
+                  ))}
+                </tr>
+              </thead>
+            ) : null}
+            <tbody>
+              {bodyRows.map((row, r) => (
+                <tr key={r}>
+                  {(row.cells ?? []).map((c, i) => (
+                    <td key={i}>{c}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    },
   },
 };

@@ -1,27 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { gsap, reduced } from "@/animations/gsap";
-import { ArrowRight, Check } from "@/components/ui/Icons";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { ArrowRight } from "@/components/ui/Icons";
 
 const FIELD =
   "w-full rounded-lg border border-transparent bg-[var(--gd-soft)] px-5 py-4 text-[0.92rem] text-[var(--gd-ink)] outline-none transition-all duration-300 placeholder:text-[rgba(91,100,120,0.6)] focus:border-[var(--gd-blue)] focus:bg-white focus:shadow-[0_0_0_4px_rgba(40,111,171,0.12)]";
 
-type Status = "idle" | "sending" | "sent" | "error";
+type Status = "idle" | "sending" | "error";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
-  const okRef = useRef<HTMLDivElement | null>(null);
-
-  /* pop-in for the success panel */
-  useEffect(() => {
-    if (status !== "sent" || reduced() || !okRef.current) return;
-    gsap.fromTo(
-      okRef.current,
-      { y: 16, scale: 0.96, autoAlpha: 0 },
-      { y: 0, scale: 1, autoAlpha: 1, duration: 0.55, ease: "back.out(1.6)" }
-    );
-  }, [status]);
+  const router = useRouter();
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -38,31 +28,14 @@ export default function ContactForm() {
       });
       const json = await res.json();
       if (json.success) {
-        setStatus("sent");
         form.reset();
-      } else {
-        setStatus("error");
+        router.push("/thank-you");
+        return;
       }
+      setStatus("error");
     } catch {
       setStatus("error");
     }
-  }
-
-  if (status === "sent") {
-    return (
-      <div
-        ref={okRef}
-        className="rounded-2xl border border-[rgba(31,179,85,0.3)] bg-[rgba(31,179,85,0.07)] p-10 text-center"
-      >
-        <span className="mx-auto grid size-14 place-items-center rounded-full bg-[#1fb355] text-white [&_svg]:size-6">
-          <Check />
-        </span>
-        <h3 className="gd-display m-0 mt-5 text-[1.3rem] text-[var(--gd-ink)]">Message sent.</h3>
-        <p className="m-0 mt-2 text-[0.92rem] leading-relaxed text-[var(--gd-muted)]">
-          Thank you! We&apos;ve received your message and typically respond within 24 hours.
-        </p>
-      </div>
-    );
   }
 
   const sending = status === "sending";
