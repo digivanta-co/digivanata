@@ -51,11 +51,7 @@ export type BlockContent = Array<
       _key: string;
     }
   | {
-      rows?: Array<{
-        cells?: Array<string>;
-        _type: "tableRow";
-        _key: string;
-      }>;
+      data?: string;
       header?: boolean;
       _type: "table";
       _key: string;

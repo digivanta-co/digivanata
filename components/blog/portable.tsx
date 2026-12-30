@@ -55,9 +55,27 @@ export const portableComponents: PortableTextComponents = {
       );
     },
     table: ({ value }) => {
-      const v = value as { rows?: { cells?: string[] }[]; header?: boolean };
-      const rows = Array.isArray(v.rows) ? v.rows : [];
+      const v = value as { data?: string; header?: boolean };
+      const raw = typeof v.data === "string" ? v.data.trim() : "";
+      if (!raw) return null;
+
+      // A markdown separator row like |---|:--:|---|
+      const isSeparator = (line: string) => /-/.test(line) && /^[\s|:-]+$/.test(line);
+      const parseRow = (line: string): string[] => {
+        if (line.includes("\t")) return line.split("\t").map((c) => c.trim()); // spreadsheet paste
+        const cells = line.split("|").map((c) => c.trim());
+        if (cells.length > 1 && cells[0] === "") cells.shift(); // drop leading |
+        if (cells.length > 1 && cells[cells.length - 1] === "") cells.pop(); // drop trailing |
+        return cells;
+      };
+
+      const rows = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !isSeparator(l))
+        .map(parseRow);
       if (!rows.length) return null;
+
       const useHeader = v.header !== false;
       const headRow = useHeader ? rows[0] : null;
       const bodyRows = useHeader ? rows.slice(1) : rows;
@@ -67,7 +85,7 @@ export const portableComponents: PortableTextComponents = {
             {headRow ? (
               <thead>
                 <tr>
-                  {(headRow.cells ?? []).map((c, i) => (
+                  {headRow.map((c, i) => (
                     <th key={i}>{c}</th>
                   ))}
                 </tr>
@@ -76,7 +94,7 @@ export const portableComponents: PortableTextComponents = {
             <tbody>
               {bodyRows.map((row, r) => (
                 <tr key={r}>
-                  {(row.cells ?? []).map((c, i) => (
+                  {row.map((c, i) => (
                     <td key={i}>{c}</td>
                   ))}
                 </tr>
